@@ -1,0 +1,8 @@
+queue_rules:
+  - name: default
+    queue_conditions:
+      - base=main
+    merge_conditions:
+      - base=main
+      - check-success = gate
+    merge_method: merge
